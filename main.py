@@ -54,6 +54,11 @@ def main() -> None: #função principal de arranque
         # Quando o interface_gui.py tiver a função de arranque pronta, liga-se aqui.
         resultado = carregar_perfil_e_simular(str(caminho_perfil), seed=args.seed)
         print(f"UI ainda não ligada; simulação base concluída ({resultado['kpis']['volume']} amostras).")
+
+        
+        from interface_gui import iniciar_interface
+
+        iniciar_interface(str(caminho_perfil), seed_inicial=args.seed)
 #corre a simulação base de contingência enquanto a GUI não está ligada
 #avisa no terminal que ainda não há janela aberta
 

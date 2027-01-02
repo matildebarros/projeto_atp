@@ -1,0 +1,9 @@
+{
+  "lambda_rate": 20.0,
+  "num_maquinas": 4,
+  "service_distribution": "normal",
+  "mean_service_time": 8.0,
+  "service_std_dev": 2.0,
+  "simulation_time": 480.0,
+  "drain_queue": true
+}
